@@ -40,8 +40,8 @@ In the Model Context Protocol (MCP) ecosystem, there are three key components th
 
 Filename | Description
 --- | ---
-[Running Servers Locally.md](</labs/Running Servers Locally.md>) | Instructions for setting up an existing server locally in your workspace.
-[Creating Servers.md](</labs/Creating Servers.md>) | Creating a server.
+[Running Servers Locally.md](<labs/Running Servers Locally.md>) | Instructions for setting up an existing server locally in your workspace.
+[Creating Servers.md](<labs/Creating Servers.md>) | Creating a server.
 
 ## Documentation and Bibliography
 

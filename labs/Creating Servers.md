@@ -142,7 +142,13 @@ Select the instructions for your development environment:
 
    c. **Test the tool**: Build and launch the inspector to verify your tool works:
    ```bash
+   # Mac/Linux
    npm run build && npx @modelcontextprotocol/inspector node build/index.js
+   ```
+
+   ```powershell
+   # Windows: Windows PowerShell doesn't support &&, so use ; instead
+   npm run build; npx @modelcontextprotocol/inspector node build/index.js
    ```
 
    d. **Expected response**: You should see a JSON response similar to this:
@@ -175,7 +181,13 @@ Select the instructions for your development environment:
    b. **Test the generated code**: Review the code Copilot created, then test it in the MCP Inspector:
 
    ```bash
+   # Mac/Linux
    npm run build && npx @modelcontextprotocol/inspector node build/index.js
+   ```
+
+   ```powershell
+   # Windows: Windows PowerShell doesn't support &&, so use ; instead
+   npm run build; npx @modelcontextprotocol/inspector node build/index.js
    ```
 
 </details>
@@ -571,13 +583,20 @@ If you want to remove your custom MCP server from your workspace:
            ],
            isError: true,
          };
+       }
      }
    );
    ```
 
    b. **Test the tool**: Build and launch the inspector to verify your tool works:
    ```bash
+   # Mac/Linux
    npm run build && npx @modelcontextprotocol/inspector node build/index.js
+   ```
+
+   ```powershell
+   # Windows: Windows PowerShell doesn't support &&, so use ; instead
+   npm run build; npx @modelcontextprotocol/inspector node build/index.js
    ```
 
    c. **Expected response**: You should see a JSON response similar to this:
